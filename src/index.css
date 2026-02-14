@@ -1,0 +1,97 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 260 15% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 260 15% 12%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 260 15% 12%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 270 60% 47%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 340 90% 50%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 260 15% 20%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 340 90% 50%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 260 15% 20%;
+    --input: 260 15% 20%;
+    --ring: 270 60% 47%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 260 15% 12%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 270 60% 47%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 340 90% 50%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 260 15% 20%;
+    --sidebar-ring: 270 60% 47%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .audio-player-controls {
+    @apply flex items-center justify-center gap-4 mt-4;
+  }
+  
+  .sound-wave {
+    @apply flex items-end h-10 gap-[2px];
+  }
+  
+  .sound-wave-bar {
+    @apply w-1 bg-spotify rounded-t-md animate-wave;
+  }
+  
+  /* Custom animation delays for wave effect */
+  .sound-wave-bar:nth-child(1) { animation-delay: 0.0s; }
+  .sound-wave-bar:nth-child(2) { animation-delay: 0.1s; }
+  .sound-wave-bar:nth-child(3) { animation-delay: 0.2s; }
+  .sound-wave-bar:nth-child(4) { animation-delay: 0.1s; }
+  .sound-wave-bar:nth-child(5) { animation-delay: 0.3s; }
+  .sound-wave-bar:nth-child(6) { animation-delay: 0.0s; }
+  .sound-wave-bar:nth-child(7) { animation-delay: 0.2s; }
+  
+  .option-card {
+    @apply flex items-center p-4 bg-card rounded-lg cursor-pointer transition-all border-2 border-transparent hover:border-accent;
+  }
+  
+  .option-card.selected {
+    @apply border-accent bg-muted;
+  }
+  
+  .option-card.correct {
+    @apply border-spotify bg-spotify/20;
+  }
+  
+  .option-card.incorrect {
+    @apply border-destructive bg-destructive/20;
+  }
+}
