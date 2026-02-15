@@ -1,9 +1,6 @@
 # BeatQuest 🎵🎧
 
-**BeatQuest** is an interactive music quiz application that challenges your knowledge across multiple genres! Test your ears with real-time song previews and climb the leaderboard.
-
-![BeatQuest Preview](https://placehold.co/600x400?text=BeatQuest+Preview) 
-*(Note: Replace this link with a real screenshot of your app!)*
+**BeatQuest** is an interactive music quiz application that challenges your knowledge across multiple genres! Test your ears with real-time song previews.
 
 ## ✨ Features
 
@@ -25,7 +22,7 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/beat-quest.git
+   git clone https://github.com/codebuddynovice/beat-quest-tunes.git
    cd beat-quest
    ```
 
@@ -43,6 +40,10 @@
 
 ## 📸 Screenshots
 
-*(Add your screenshots here!)*
+
+
+https://github.com/user-attachments/assets/de43b14c-7929-443a-a72c-182e31b18932
+
+
 
 
